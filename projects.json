@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:45:07.291Z",
+  "generatedAt": "2026-12-01T21:09:55.648Z",
   "projects": [
     {
       "name": "fresher-jobs",
@@ -9,7 +9,7 @@
       "live": "https://hedaprateek.github.io/fresher-jobs/",
       "status": "live",
       "category": "live",
-      "pushedAt": "2026-11-30T08:58:53Z"
+      "pushedAt": "2026-12-01T16:38:02Z"
     },
     {
       "name": "IPO Tracker",
@@ -19,7 +19,7 @@
       "live": "https://hedaprateek.github.io/ipo-tracker/",
       "status": "live",
       "category": "live",
-      "pushedAt": "2026-11-30T04:07:41Z"
+      "pushedAt": "2026-12-01T06:04:16Z"
     },
     {
       "name": "Local Services & Help",
