@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7ef">
+  <meta name="description" content="Join Swasthya se Samruddhi — Health and Wellness Expo, 17–19 December 2026 at Mahesh Bhavan. Discover doctor-led sessions, CPR and practical health training, and wellness counters.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Swasthya se Samruddhi — Health and Wellness Expo">
+  <meta property="og:description" content="Three days of health conversations, practical learning and wellness discovery. 17–19 December 2026 at Mahesh Bhavan.">
+  <title>Swasthya se Samruddhi — Health and Wellness Expo</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f7ef;
+      --white: #fffef9;
+      --ink: #19382f;
+      --muted: #64746b;
+      --green: #26634e;
+      --green-dark: #1c493a;
+      --lime: #dce8a8;
+      --orange: #e58b59;
+      --line: #dce2d3;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+
+    .topline {
+      padding: 11px 20px;
+      background: var(--green-dark);
+      color: #f7f8ec;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 650;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding-block: 22px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 750;
+      letter-spacing: .015em;
+    }
+    .brand-mark {
+      display: grid;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--lime);
+      color: var(--green-dark);
+    }
+    .brand-mark svg { width: 22px; height: 22px; }
+    .nav { display: flex; align-items: center; gap: 30px; }
+    .nav a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .nav a:hover { color: var(--green); }
+    .nav .nav-cta {
+      padding: 11px 17px;
+      border: 1px solid var(--green);
+      border-radius: 999px;
+      color: var(--green);
+    }
+
+    .hero {
+      position: relative;
+      display: grid;
+      min-height: 520px;
+      grid-template-columns: 1.1fr .9fr;
+      align-items: center;
+      gap: 34px;
+      padding-block: 52px 74px;
+    }
+    .hero-copy { position: relative; z-index: 1; padding-block: 18px; }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 22px;
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 24px; height: 1px; background: var(--orange); content: ""; }
+    h1 {
+      max-width: 650px;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(52px, 7.3vw, 91px);
+      font-weight: 400;
+      letter-spacing: -.055em;
+      line-height: .99;
+    }
+    h1 em { color: var(--green); font-weight: 400; }
+    .hero-description {
+      max-width: 460px;
+      margin: 24px 0 28px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 20px;
+      border: 1px solid var(--green);
+      border-radius: 999px;
+      background: var(--green);
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: var(--green-dark); }
+    .button.secondary { background: transparent; color: var(--green); }
+    .button.secondary:hover { background: #e9eee1; }
+    .button svg { width: 16px; height: 16px; }
+
+    .hero-art {
+      position: relative;
+      display: grid;
+      min-height: 390px;
+      overflow: hidden;
+      place-items: center;
+      border-radius: 48% 48% 8px 8px;
+      background: #e4ebd1;
+    }
+    .sun { position: absolute; top: 13%; right: 14%; width: 92px; height: 92px; border-radius: 50%; background: #f1c184; }
+    .art-leaf {
+      position: absolute;
+      width: 150px;
+      height: 250px;
+      border: 2px solid rgba(38, 99, 78, .35);
+      border-radius: 100% 0 100% 0;
+      transform: rotate(38deg);
+    }
+    .art-leaf.one { left: 16%; bottom: -16%; }
+    .art-leaf.two { right: 14%; bottom: -15%; transform: rotate(-35deg) scale(.8); }
+    .event-stamp {
+      position: relative;
+      display: grid;
+      width: min(250px, 70%);
+      aspect-ratio: 1;
+      align-content: center;
+      justify-items: center;
+      border: 1px solid rgba(38, 99, 78, .32);
+      border-radius: 50%;
+      background: rgba(255, 254, 249, .85);
+      text-align: center;
+      box-shadow: 0 18px 50px rgba(25, 56, 47, .08);
+    }
+    .event-stamp small {
+      color: var(--green);
+      font-size: 10px;
+      font-weight: 750;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .event-stamp strong {
+      margin-block: 10px 6px;
+      font-family: var(--serif);
+      font-size: 34px;
+      font-weight: 400;
+      line-height: 1;
+    }
+    .event-stamp span { color: var(--muted); font-size: 12px; }
+
+    .quick-facts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-block: 1px solid var(--line);
+    }
+    .fact { display: flex; align-items: center; gap: 15px; padding: 22px 10px 22px 2px; }
+    .fact + .fact { padding-left: 32px; border-left: 1px solid var(--line); }
+    .fact-icon {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      flex: none;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--lime);
+      color: var(--green-dark);
+    }
+    .fact-icon svg { width: 19px; height: 19px; }
+    .fact small { display: block; margin-bottom: 4px; color: var(--muted); font-size: 11px; }
+    .fact strong { font-size: 14px; font-weight: 700; }
+
+    section { scroll-margin-top: 20px; }
+    .section { padding-block: 106px; }
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 30px;
+      margin-bottom: 38px;
+    }
+    .section-kicker {
+      margin: 0 0 12px;
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+    h2 {
+      max-width: 600px;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(38px, 5vw, 58px);
+      font-weight: 400;
+      letter-spacing: -.04em;
+      line-height: 1.05;
+    }
+    .section-intro { max-width: 360px; margin: 0 0 3px; color: var(--muted); font-size: 14px; line-height: 1.7; }
+    .experience-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .experience-card {
+      min-height: 262px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: var(--white);
+    }
+    .card-number {
+      display: inline-grid;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border-radius: 50%;
+      background: #edf1df;
+      color: var(--green);
+      font-family: var(--serif);
+      font-size: 18px;
+    }
+    .experience-card h3 { margin: 29px 0 10px; font-family: var(--serif); font-size: 25px; font-weight: 400; }
+    .experience-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .note {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .note::before { width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--orange); content: ""; }
+
+    .session-banners { display: grid; gap: 12px; }
+    .session-banner {
+      display: grid;
+      grid-template-columns: minmax(150px, .7fr) 1.5fr minmax(190px, .8fr);
+      align-items: center;
+      gap: 24px;
+      padding: 22px 26px;
+      border: 1px solid var(--line);
+      background: #f0f3e7;
+    }
+    .session-banner:nth-child(2) { background: #f8eee3; }
+    .session-banner:nth-child(3) { background: #eaf1ed; }
+    .session-label, .session-timing span {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 750;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .session-label { color: var(--green); }
+    .session-slot { font-family: var(--serif); font-size: 23px; font-weight: 400; }
+    .session-info h3 { margin: 0 0 5px; font-family: var(--serif); font-size: 23px; font-weight: 400; }
+    .session-info p, .session-timing strong { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    .session-timing { padding-left: 22px; border-left: 1px solid rgba(25, 56, 47, .16); }
+    .session-timing strong { display: block; color: var(--ink); font-weight: 650; }
+    .session-timing small { display: block; margin-top: 3px; color: var(--muted); font-size: 11px; }
+
+    .dates-section { background: #eaf0df; }
+    .dates-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .date-card { padding: 23px 24px; border-top: 2px solid var(--green); background: var(--white); }
+    .date-card span { color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .date-card strong { display: block; margin-top: 9px; font-family: var(--serif); font-size: 30px; font-weight: 400; }
+    .date-card p { margin: 8px 0 0; color: var(--muted); font-size: 12px; }
+
+    .visit {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 46px;
+      padding-block: 96px;
+    }
+    .visit-panel {
+      position: relative;
+      display: flex;
+      min-height: 270px;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      padding: 28px;
+      border-radius: 4px;
+      background: var(--green-dark);
+      color: white;
+    }
+    .visit-panel::after {
+      position: absolute;
+      right: -44px;
+      bottom: -100px;
+      width: 260px;
+      height: 260px;
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: 50%;
+      box-shadow: 0 0 0 28px rgba(255, 255, 255, .04), 0 0 0 58px rgba(255, 255, 255, .035);
+      content: "";
+    }
+    .visit-panel small { color: #dce8a8; font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .visit-panel strong { position: relative; z-index: 1; max-width: 290px; font-family: var(--serif); font-size: 37px; font-weight: 400; line-height: 1.1; }
+    .visit-copy h2 { margin-bottom: 17px; }
+    .visit-copy p { max-width: 440px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
+    .visit-copy .venue { margin-top: 24px; color: var(--ink); font-size: 16px; font-weight: 700; }
+    .visit-copy .venue-label { margin-bottom: 5px; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+
+    .site-footer { padding-block: 22px; border-top: 1px solid var(--line); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-inner p { margin: 0; color: var(--muted); font-size: 11px; }
+    .footer-inner strong { color: var(--ink); font-weight: 700; }
+    .footer-inner a { color: var(--green); font-size: 11px; text-decoration: none; }
+    .stunity-credit {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 26px auto 34px;
+      padding: 20px 16px 0;
+      max-width: 1120px;
+      border-top: 1px solid rgba(128, 128, 128, .22);
+      font-family: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace;
+      font-size: 11px;
+      letter-spacing: .16em;
+      line-height: 1.5;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .stunity-credit .sc-dot { width: 6px; height: 6px; flex: none; border-radius: 50%; background: var(--green); opacity: .75; }
+    .stunity-credit b { font-weight: 500; color: var(--ink); }
+    .stunity-credit[data-print-only] { display: none; }
+
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 36px, 560px); }
+      .site-header { padding-block: 16px; }
+      .nav { gap: 14px; }
+      .nav a { font-size: 12px; }
+      .nav a:not(.nav-cta) { display: none; }
+      .nav .nav-cta { padding: 9px 13px; }
+      .hero { min-height: auto; grid-template-columns: 1fr; gap: 30px; padding-block: 45px 48px; }
+      h1 { max-width: 580px; font-size: clamp(54px, 13vw, 78px); }
+      .hero-art { min-height: 300px; border-radius: 48% 48% 4px 4px; }
+      .sun { width: 70px; height: 70px; }
+      .event-stamp { width: 210px; }
+      .quick-facts { grid-template-columns: 1fr; }
+      .fact { padding: 17px 0; }
+      .fact + .fact { padding-left: 0; border-top: 1px solid var(--line); border-left: 0; }
+      .section { padding-block: 72px; }
+      .section-heading { align-items: start; flex-direction: column; gap: 16px; margin-bottom: 26px; }
+      .experience-grid, .dates-grid { grid-template-columns: 1fr; }
+      .experience-card { min-height: auto; padding: 23px; }
+      .experience-card h3 { margin-top: 21px; }
+      .session-banner { grid-template-columns: 1fr 1fr; gap: 17px; padding: 19px; }
+      .session-info { grid-column: 1 / -1; grid-row: 2; }
+      .session-timing { padding-left: 16px; }
+      .date-card { padding: 19px 21px; }
+      .visit { grid-template-columns: 1fr; gap: 32px; padding-block: 70px; }
+      .visit-panel { min-height: 230px; }
+      .stunity-credit { margin-bottom: 24px; }
+    }
+    @media (max-width: 390px) {
+      .brand { font-size: 11px; }
+      .brand-mark { width: 34px; height: 34px; }
+      .topline { font-size: 9px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+    @media print {
+      @page { margin-bottom: 24mm; }
+      body { background: #fff; }
+      .topline, .nav, .actions { display: none !important; }
+      .hero { min-height: 0; padding-block: 30px; }
+      .hero-art { min-height: 250px; }
+      .section, .visit { padding-block: 32px; }
+      .stunity-credit, .stunity-credit[data-print-only] {
+        display: flex !important;
+        position: fixed;
+        right: 0;
+        bottom: -16mm;
+        left: 0;
+        margin: 0;
+        padding: 3mm 0 0;
+        max-width: none;
+        border-top: .2mm solid #c9c9c9;
+        background: #fff;
+        color: #5b5b5b;
+        font-size: 7.5pt;
+        letter-spacing: .14em;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .stunity-credit b { color: #111; }
+      .stunity-credit .sc-dot { background: #8a8a8a; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline">Three days to learn, connect &amp; feel well</div>
+
+  <header class="site-header wrap">
+    <a class="brand" href="#home" aria-label="Swasthya se Samruddhi home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M12 20s-7-4.2-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.8-7 10-7 10Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M12 7v7m-3.5-3.5h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span>Swasthya se Samruddhi</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#experiences">What to explore</a>
+      <a href="#doctor-sessions">Doctor sessions</a>
+      <a href="#dates">Dates</a>
+      <a class="nav-cta" href="#visit">Find the venue</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Health &amp; wellness expo · 2026</p>
+        <h1 id="hero-title">A healthier life, <em>together.</em></h1>
+        <p class="hero-description">Swasthya se Samruddhi brings people together for thoughtful health conversations, practical learning and new ways to care for everyday wellbeing.</p>
+        <div class="actions">
+          <a class="button" href="#experiences">
+            Explore the expo
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="button secondary" href="#dates">Save the dates</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Event dates: 17 to 19 December 2026">
+        <span class="sun" aria-hidden="true"></span>
+        <span class="art-leaf one" aria-hidden="true"></span>
+        <span class="art-leaf two" aria-hidden="true"></span>
+        <div class="event-stamp">
+          <small>Join us</small>
+          <strong>17—19</strong>
+          <span>December 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="quick-facts wrap" aria-label="Event details">
+      <div class="fact">
+        <span class="fact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="6" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 3v5m8-5v5M4 10h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </span>
+        <span><small>When</small><strong>17–19 December 2026</strong></span>
+      </div>
+      <div class="fact">
+        <span class="fact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="1.6"/></svg>
+        </span>
+        <span><small>Where</small><strong>Mahesh Bhavan</strong></span>
+      </div>
+    </div>
+
+    <section class="section wrap" id="experiences" aria-labelledby="experiences-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Discover at the expo</p>
+          <h2 id="experiences-title">Useful knowledge.<br>For real life.</h2>
+        </div>
+        <p class="section-intro">Explore an engaging mix of expert perspectives, hands-on learning and health-focused discoveries.</p>
+      </div>
+      <div class="experience-grid">
+        <article class="experience-card">
+          <span class="card-number" aria-hidden="true">01</span>
+          <h3>Doctor-led sessions</h3>
+          <p>Hear from doctors in informative lectures and conversations about health and wellbeing.</p>
+        </article>
+        <article class="experience-card">
+          <span class="card-number" aria-hidden="true">02</span>
+          <h3>CPR &amp; practical training</h3>
+          <p>Take part in CPR and other training sessions designed to build practical know-how.</p>
+        </article>
+        <article class="experience-card">
+          <span class="card-number" aria-hidden="true">03</span>
+          <h3>Health &amp; wellness counters</h3>
+          <p>Browse counters featuring health-related items and explore what's available.</p>
+        </article>
+      </div>
+      <p class="note">Session timings and participant details will be shared closer to the event.</p>
+    </section>
+
+    <section class="section" id="doctor-sessions" aria-labelledby="sessions-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Learn from health professionals</p>
+            <h2 id="sessions-title">Doctor-led sessions.</h2>
+          </div>
+          <p class="section-intro">The session programme is being prepared. These banner spaces will be updated when topics, speakers and timings are confirmed.</p>
+        </div>
+        <div class="session-banners">
+          <article class="session-banner">
+            <div><span class="session-label">Session details coming soon</span><strong class="session-slot">Session banner</strong></div>
+            <div class="session-info"><h3>Topic to be announced</h3><p>Doctor and speaker details will be shared soon.</p></div>
+            <div class="session-timing"><span>Date &amp; time</span><strong>To be announced</strong><small>Check back for updates</small></div>
+          </article>
+          <article class="session-banner">
+            <div><span class="session-label">Session details coming soon</span><strong class="session-slot">Session banner</strong></div>
+            <div class="session-info"><h3>Topic to be announced</h3><p>Doctor and speaker details will be shared soon.</p></div>
+            <div class="session-timing"><span>Date &amp; time</span><strong>To be announced</strong><small>Check back for updates</small></div>
+          </article>
+          <article class="session-banner">
+            <div><span class="session-label">Session details coming soon</span><strong class="session-slot">Session banner</strong></div>
+            <div class="session-info"><h3>Topic to be announced</h3><p>Doctor and speaker details will be shared soon.</p></div>
+            <div class="session-timing"><span>Date &amp; time</span><strong>To be announced</strong><small>Check back for updates</small></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dates-section" id="dates" aria-labelledby="dates-title">
+      <div class="section wrap">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Mark your calendar</p>
+            <h2 id="dates-title">Three days, one shared focus.</h2>
+          </div>
+          <p class="section-intro">Make a note of the dates. More information about the programme is coming soon.</p>
+        </div>
+        <div class="dates-grid">
+          <article class="date-card"><span>Day one</span><strong>17 December</strong><p>Thursday · 2026</p></article>
+          <article class="date-card"><span>Day two</span><strong>18 December</strong><p>Friday · 2026</p></article>
+          <article class="date-card"><span>Day three</span><strong>19 December</strong><p>Saturday · 2026</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit wrap" id="visit" aria-labelledby="visit-title">
+      <div class="visit-panel" aria-hidden="true">
+        <small>See you there</small>
+        <strong>Good health is something we grow together.</strong>
+      </div>
+      <div class="visit-copy">
+        <p class="section-kicker">Plan your visit</p>
+        <h2 id="visit-title">Make space for wellbeing.</h2>
+        <p>Join us for Swasthya se Samruddhi — Health and Wellness Expo. Further event and visitor information will be shared as it is confirmed.</p>
+        <p class="venue-label">Venue</p>
+        <p class="venue">Mahesh Bhavan</p>
+        <p class="venue-label">Dates</p>
+        <p class="venue">17–19 December 2026</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <p><strong>Swasthya se Samruddhi</strong> · Health and Wellness Expo</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <div class="stunity-credit" id="stunityCredit"><span class="sc-dot"></span><span>Stunity Tech — by <b>Prateek</b></span></div>
+</body>
+</html>
