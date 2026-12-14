@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:49:38.891Z",
+  "generatedAt": "2026-12-14T19:22:01.692Z",
   "projects": [
     {
       "name": "mnm-ichalkaranji",
@@ -9,17 +9,7 @@
       "live": "https://hedaprateek.github.io/mnm-ichalkaranji/",
       "status": "live",
       "category": "live",
-      "pushedAt": "2026-12-13T16:33:16Z"
-    },
-    {
-      "name": "fresher-jobs",
-      "description": "Entry-level and internship openings in India, read from each employer's own hiring system. No agents, no fees.",
-      "stack": "HTML",
-      "repo": "https://github.com/hedaprateek/fresher-jobs",
-      "live": "https://hedaprateek.github.io/fresher-jobs/",
-      "status": "live",
-      "category": "live",
-      "pushedAt": "2026-12-13T13:51:50Z"
+      "pushedAt": "2026-12-14T19:09:33Z"
     },
     {
       "name": "IPO Tracker",
@@ -29,7 +19,17 @@
       "live": "https://hedaprateek.github.io/ipo-tracker/",
       "status": "live",
       "category": "live",
-      "pushedAt": "2026-12-13T10:05:41Z"
+      "pushedAt": "2026-12-14T17:42:05Z"
+    },
+    {
+      "name": "fresher-jobs",
+      "description": "Entry-level and internship openings in India, read from each employer's own hiring system. No agents, no fees.",
+      "stack": "HTML",
+      "repo": "https://github.com/hedaprateek/fresher-jobs",
+      "live": "https://hedaprateek.github.io/fresher-jobs/",
+      "status": "live",
+      "category": "live",
+      "pushedAt": "2026-12-14T14:53:21Z"
     },
     {
       "name": "Local Services & Help",
