@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:26:38.419Z",
+  "generatedAt": "2026-12-17T09:55:01.072Z",
   "projects": [
     {
       "name": "IPO Tracker",
@@ -9,7 +9,7 @@
       "live": "https://hedaprateek.github.io/ipo-tracker/",
       "status": "live",
       "category": "live",
-      "pushedAt": "2026-12-16T12:52:14Z"
+      "pushedAt": "2026-12-17T08:48:48Z"
     },
     {
       "name": "fresher-jobs",
@@ -19,7 +19,7 @@
       "live": "https://hedaprateek.github.io/fresher-jobs/",
       "status": "live",
       "category": "live",
-      "pushedAt": "2026-12-16T11:55:32Z"
+      "pushedAt": "2026-12-17T06:35:50Z"
     },
     {
       "name": "mnm-ichalkaranji",
