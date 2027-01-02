@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T11:09:51.903Z",
+  "generatedAt": "2027-01-02T10:27:07.151Z",
   "projects": [
     {
-      "name": "IPO Tracker",
-      "description": "Open, upcoming and closed IPOs with a live GMP trend and an apply-or-avoid read on each issue, refreshed every 30 minutes.",
-      "stack": "JS · GH Actions",
-      "repo": "https://github.com/hedaprateek/ipo-tracker",
-      "live": "https://hedaprateek.github.io/ipo-tracker/",
+      "name": "mnm-ichalkaranji",
+      "description": "No description yet — see the repo.",
+      "stack": "HTML",
+      "repo": "https://github.com/hedaprateek/mnm-ichalkaranji",
+      "live": "https://hedaprateek.github.io/mnm-ichalkaranji/",
       "status": "live",
       "category": "live",
-      "pushedAt": "2027-01-01T10:55:21Z"
+      "pushedAt": "2027-01-02T07:53:51Z"
     },
     {
       "name": "fresher-jobs",
@@ -19,17 +19,17 @@
       "live": "https://hedaprateek.github.io/fresher-jobs/",
       "status": "live",
       "category": "live",
-      "pushedAt": "2027-01-01T07:38:15Z"
+      "pushedAt": "2027-01-02T07:06:29Z"
     },
     {
-      "name": "mnm-ichalkaranji",
-      "description": "No description yet — see the repo.",
-      "stack": "HTML",
-      "repo": "https://github.com/hedaprateek/mnm-ichalkaranji",
-      "live": "https://hedaprateek.github.io/mnm-ichalkaranji/",
+      "name": "IPO Tracker",
+      "description": "Open, upcoming and closed IPOs with a live GMP trend and an apply-or-avoid read on each issue, refreshed every 30 minutes.",
+      "stack": "JS · GH Actions",
+      "repo": "https://github.com/hedaprateek/ipo-tracker",
+      "live": "https://hedaprateek.github.io/ipo-tracker/",
       "status": "live",
       "category": "live",
-      "pushedAt": "2026-12-23T16:32:01Z"
+      "pushedAt": "2027-01-02T07:01:08Z"
     },
     {
       "name": "Local Services & Help",
